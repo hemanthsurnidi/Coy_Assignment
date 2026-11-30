@@ -78,7 +78,7 @@ Coy's core product principle is **privacy-first mutual discovery**: users should
 ### Setup
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/hemanthsurnidi/Coy_Assignment.git
 cd Coy_Assignment
 npm install
 ```
